@@ -9,8 +9,17 @@
 | Pin5 (TxD-) | Pin11 (RxD-) Green  |
 
 ![RS422 connection](doc/RS422.JPG)
-![RS422 connection](doc/power.JPG)
 ![RS422 connection](doc/sick300Connection.JPG)
+
+
+|  BrainBoxes |     Power supply    |
+|:-----------:|:-------------------:|
+|  Pin1 (GND) |          GND        |
+| Pin2 (+V A) | +5V to +30Volts DC  |
+
+![RS422 connection](doc/power.JPG)
+
+[Brainboxes ES-511-datasheet](http://www.brainboxes.com/files/catalog/product/ES/ES-511/documents/ES-511-datasheet.pdf)
 
 # Visualise Data
 ```
