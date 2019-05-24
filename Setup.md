@@ -2,6 +2,12 @@
 
 On Windows, install the "USB driver" + "CDS" from [the official website](https://www.sick.com/ag/en/opto-electronic-protective-devices/safety-laser-scanners/s300-professional/c/g187237) and configure your Sick 300 pro. You can download my config settings [here](doc/S300LaserScannerConfigurationProtocol.pdf).
 
+#### Must have settings
+|  Setting name |      Value     |
+|:-------------:|:--------------:|
+| Baud rate     | 500 kBaud      |
+| Send mode     | Continuous data output |
+
 ## Connection
 
 |  BrainBoxes |      Sick300pro     |
