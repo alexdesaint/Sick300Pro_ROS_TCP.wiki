@@ -22,7 +22,7 @@
 [Brainboxes ES-511-datasheet](http://www.brainboxes.com/files/catalog/product/ES/ES-511/documents/ES-511-datasheet.pdf)
 
 # Networking
-By default, the Brainboxe will take the IP address written in it (192.168.127.254 for me) and the port 9000. If you need to access the RS422 yellow port, you need to add one to the port (9001) or 2 if you need to access the gray port (9002).
+By default, the Brainboxe will take the IP address written in it (192.168.127.254 for me) and the port 9000. If you need to access the RS422 yellow input, you need to add one to the port (9001) or 2 if you need to access the grey input (9002).
 
 # Visualise Data
 ```
