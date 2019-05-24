@@ -24,15 +24,21 @@
 # Networking
 By default, the Brainboxe will take the IP address written in it (192.168.127.254 for me) and the port 9000. If you need to access the RS422 yellow input, you need to add one to the port (9001) or 2 if you need to access the grey input (9002).
 
-# Visualise Data
-```
-catkin_make
-rosmake sicks300 sicks300
-roscore &
-rosrun sicks300 sick300_driver &
-rviz &
-```
-Set `Fixed frame` to `base_link` then
-Add --> By topic --> LaserScan
+## Run
 
+1. Create a ROS project
+1. Clone this package in `src`
+1. Build with :
+    ```
+    catkin_make
+    rosmake sicks300 sicks300
+    ```
+1. Run (don't forget to have `roscore` in the background) `rosrun sicks300 sick300_driver`
+
+## Visualise data with rviz
+1. Run `rviz`
+1. Set `Fixed frame` to `base_link` then
+1. Add --> By topic --> LaserScan
+
+## Visualise data in console
 To just see messages in console : `rostopic echo laserscan`
