@@ -1,6 +1,6 @@
 ## Configuration
 
-The configration files of the Sick300pro I made can be found [here](doc/S300pro Settings.zip)
+The configration files of the Sick300pro I made can be found ![here](doc/S300pro Settings.zip)
 
 ## Connection
 
