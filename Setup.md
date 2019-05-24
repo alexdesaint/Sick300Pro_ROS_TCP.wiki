@@ -1,6 +1,6 @@
 ## Configuration
 
-The configration files of the Sick300pro I made can be found ![here](doc/S300pro Settings.zip)
+On Windows install the "USB driver" + "CDS" from [there](https://www.sick.com/ag/en/opto-electronic-protective-devices/safety-laser-scanners/s300-professional/c/g187237) and configure your Sick 300 pro. You can see my config settings [here](doc/S300LaserScannerConfigurationProtocol.pdf)
 
 ## Connection
 
