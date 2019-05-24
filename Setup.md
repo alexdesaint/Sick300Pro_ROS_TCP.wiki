@@ -8,6 +8,10 @@
 | Pin4 (TxD+) | Pin12 (RxD+) Gwhite |
 | Pin5 (TxD-) | Pin11 (RxD-) Green  |
 
+![RS422 connection](doc/RS422.JPG)
+![RS422 connection](doc/power.JPG)
+![RS422 connection](doc/sick300Connection.JPG)
+
 # Visualise Data
 ```
 catkin_make
