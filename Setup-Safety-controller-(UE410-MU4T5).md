@@ -20,7 +20,7 @@ In [OPERATING INSTRUCTIONS](https://cdn.sick.com/media/docs/2/92/092/Operating_i
 #### Must have settings on the S300 pro
 |  Setting name |      Value     |
 |:-------------:|:--------------:|
-| Protective field | Set the area and as output |
+| Protective field | Set the area and set as output |
 
 ## Connection
 
