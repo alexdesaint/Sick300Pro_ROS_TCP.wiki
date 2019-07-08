@@ -1,3 +1,12 @@
+## Configuration
+
+|  Setting name |      Value     |
+|:-------------:|:--------------:|
+| FUNCTION | 8 |
+| TIMER | 0 |
+
+#### Documentation
+
 In [OPERATING INSTRUCTIONS](https://cdn.sick.com/media/docs/2/92/092/Operating_instructions_Flexi_Classic_Modular_Safety_Controller_en_IM0019092.PDF) :
 - Controls and status indicators : p23
 - Program : p35, p45
@@ -5,6 +14,15 @@ In [OPERATING INSTRUCTIONS](https://cdn.sick.com/media/docs/2/92/092/Operating_i
 - Changing the program : p91
 - Error : p93
 - S1, S2, S3 : p74
+
+
+
+#### Must have settings on the S300 pro
+|  Setting name |      Value     |
+|:-------------:|:--------------:|
+| Protective field | Set the area and as output |
+
+## Connection
 
 |  Flexi Classic | Connected |
 |:--------------:|:---------:|
