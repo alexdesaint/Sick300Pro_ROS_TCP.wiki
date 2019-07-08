@@ -9,7 +9,7 @@
 
 In [OPERATING INSTRUCTIONS](https://cdn.sick.com/media/docs/2/92/092/Operating_instructions_Flexi_Classic_Modular_Safety_Controller_en_IM0019092.PDF) :
 - Controls and status indicators : p23
-- Program : p35, p45
+- Program description : p35, p45
 - Choosing program : p19
 - Changing the program : p91
 - Error : p93
