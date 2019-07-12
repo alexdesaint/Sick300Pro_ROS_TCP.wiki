@@ -8,6 +8,21 @@ On Windows, install the "USB driver" + "CDS" from [the official website](https:/
 | Baud rate     | 500 kBaud      |
 | Send mode     | Continuous data output |
 
+#### Must have settings on the Brain Boxes
+
+|  Setting name |      Value     |
+|:-------------:|:--------------:|
+| Port Type     | RS422      |
+| Baud rate     | 500 000 bps      |
+| Data Bits     | 8 bits      |
+| Stop Bits     | 1 bit      |
+| Parity        | none      |
+| Flow Control  | none      |
+| Duplex Mode   | RS422 full duplex |
+| Protocol Type | Raw TCP      |
+
+Don't forget to setup the network.
+
 ## Connection
 
 |  BrainBoxes |      Sick300pro     |
