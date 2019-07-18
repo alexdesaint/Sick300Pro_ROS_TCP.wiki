@@ -1,15 +1,16 @@
 ## Configuration
 
-On Windows, install the "USB driver" + "CDS" from [the official website](https://www.sick.com/ag/en/opto-electronic-protective-devices/safety-laser-scanners/s300-professional/c/g187237) and configure your Sick 300 pro. You can download my config settings [here](doc/S300LaserScannerConfigurationProtocol.pdf).
+#### Create a network 
 
-#### Must have settings on the S300 pro
-|  Setting name |      Value     |
-|:-------------:|:--------------:|
-| Baud rate     | 500 kBaud      |
-| Send mode     | Continuous data output |
+By default, the Brainboxe will take the IP address written in it (`192.168.127.254` for me) and the port `9000`. 
+1. Connect the Brainboxe to your computer with an Ethernet cable.
+1. Configure your computer with a fixed IP address (`192.168.127.253` for example), netmask of `255.255.255.0` and a gateway of `0.0.0.0`
+1. wait a minute for the connection to establish (red led turn green)
+1. Connect with your web browser to the IP address of the Brainboxe (`192.168.127.254` for me)
 
 #### Must have settings on the Brain Boxes
 
+For the 2 input port :
 |  Setting name |      Value     |
 |:-------------:|:--------------:|
 | Port Type     | RS422      |
@@ -47,24 +48,21 @@ On the black port :
 
 [Brainboxes ES-511-datasheet](http://www.brainboxes.com/files/catalog/product/ES/ES-511/documents/ES-511-datasheet.pdf)
 
-# Networking
-By default, the Brainboxe will take the IP address written in it (192.168.127.254 for me) and the port 9000. If you need to access the RS422 yellow input, you need to add one to the port (9001) or 2 if you need to access the grey input (9002).
-
 ## Run
 
-1. Create a ROS project
+1. Create a ROS project (don't forget to source the setup.bash)
 1. Clone this package in `src`
-1. Build with :
-    ```
-    catkin_make
-    rosmake sicks300 sicks300
-    ```
-1. Run (don't forget to have `roscore` in the background) `rosrun sicks300 sick300_driver`
+1. Build with `catkin_make`
+1. Run (don't forget to have `roscore` in the background) :
+    - If you need to access the RS422 yellow input, you need to add one to the port (9001 by defaut) or 2 if you need to access the grey input (9002 by defaut).
+    - To run two time the same package in parralel you need to set a different name to each package with `__name`
+    - `rosrun sicks300 sick300_driver _topic_name:=sick2 _port:=9002 __name:=sick300_2`
+    - `rosrun sicks300 sick300_driver _topic_name:=sick1`
 
 ## Visualise data with rviz
 1. Run `rviz`
-1. Set `Fixed frame` to `base_link` then
-1. Add --> By topic --> LaserScan
+1. Set `Fixed frame` to `base_link`
+1. Add --> By topic --> LaserScan (or the topic name you gave)
 
 ## Visualise data in console
 To just see messages in console : `rostopic echo laserscan`
