@@ -21,21 +21,22 @@ On Windows, install the "USB driver" + "CDS" from [the official website](https:/
 | Duplex Mode   | RS422 full duplex |
 | Protocol Type | Raw TCP      |
 
-Don't forget to setup the network.
-
 ## Connection
 
-|  BrainBoxes |      Sick300pro     |
-|:-----------:|:-------------------:|
-|  Pin1 (GND) |          NaN        |
-| Pin2 (RxD-) |  Pin23 (TxD-) Brown |
-| Pin3 (RxD+) | Pin24 (TxD+) Bwhite |
-| Pin4 (TxD+) | Pin12 (RxD+) Gwhite |
-| Pin5 (TxD-) | Pin11 (RxD-) Green  |
+On the gray and yellow port :
+
+|  BrainBoxes |  Sick300pro  |
+|:-----------:|:------------:|
+|  Pin1 (GND) |              |
+| Pin2 (RxD-) | Pin23 (TxD-) |
+| Pin3 (RxD+) | Pin24 (TxD+) |
+| Pin4 (TxD+) | Pin12 (RxD+) |
+| Pin5 (TxD-) | Pin11 (RxD-) |
 
 ![RS422 connection](doc/RS422.JPG)
 ![RS422 connection](doc/sick300Connection.JPG)
 
+On the black port :
 
 |  BrainBoxes |     Power supply    |
 |:-----------:|:-------------------:|
