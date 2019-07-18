@@ -2,7 +2,7 @@
 
 |  Setting name |      Value     |
 |:-------------:|:--------------:|
-| FUNCTION | 8 |
+| FUNCTION | 7 |
 | TIMER | 0 |
 
 #### Documentation
@@ -15,12 +15,10 @@ In [OPERATING INSTRUCTIONS](https://cdn.sick.com/media/docs/2/92/092/Operating_i
 - Error : p93
 - S1, S2, S3 : p74
 
-
-
 #### Must have settings on the S300 pro
 |  Setting name |      Value     |
 |:-------------:|:--------------:|
-| Protective field | Set the area and set as output |
+| Protective field | Set the area and set as output pin 13 |
 
 ## Connection
 
@@ -34,11 +32,11 @@ In [OPERATING INSTRUCTIONS](https://cdn.sick.com/media/docs/2/92/092/Operating_i
 | S1 | X1 |
 | S2 | X2 |
 | S3 | V+  |
-| I1 | S300 out |
-| I2 | S300 out |
-| I3 | S300 out |
-| I4 | S300 out |
-| Q1 | Enable RUN |
-| Q2 | Enable RUN |
+| I1 | S300 1 out |
+| I2 | S300 1 out |
+| I3 | S300 2 out |
+| I4 | S300 2 out |
+| Q1 |  |
+| Q2 |  |
 | Q3 | Enable RUN |
 | Q4 | Enable RUN |
