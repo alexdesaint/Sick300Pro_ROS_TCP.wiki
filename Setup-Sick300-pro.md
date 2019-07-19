@@ -4,6 +4,7 @@ You will need :
 - The RS 232 to USB cable
 
 For the network part :
+
 |  Setting name |      Value     |
 |:-------------:|:--------------:|
 | Baud rate     | 500 kBaud      |
