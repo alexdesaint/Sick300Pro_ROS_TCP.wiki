@@ -7,6 +7,8 @@
 
 ### General connection
 
+![Alt text](doc/shematic.svg)
+
 ```dot
 digraph G {
     graph [rankdir = LR, splines=lines];
