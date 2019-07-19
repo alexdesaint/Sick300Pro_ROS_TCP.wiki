@@ -11,6 +11,7 @@ By default, the Brainboxe will take the IP address written in it (`192.168.127.2
 #### Must have settings on the Brain Boxes
 
 For the 2 input port :
+
 |  Setting name |      Value     |
 |:-------------:|:--------------:|
 | Port Type     | RS422      |
