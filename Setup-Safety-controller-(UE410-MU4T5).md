@@ -15,11 +15,6 @@ In [OPERATING INSTRUCTIONS](https://cdn.sick.com/media/docs/2/92/092/Operating_i
 - Error : p93
 - S1, S2, S3 : p74
 
-#### Must have settings on the S300 pro
-|  Setting name |      Value     |
-|:-------------:|:--------------:|
-| Protective field | Set the area and set as output pin 13 |
-
 ## Connection
 
 |  Flexi Classic | Connected |
