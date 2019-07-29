@@ -5,7 +5,7 @@
 
 ## Settings
 
-My [example](doc/S300LaserScannerConfigurationProtocol.pdf)
+Download my [example](doc/S300LaserScannerConfigurationProtocol.pdf).
 
 ### Network
 
